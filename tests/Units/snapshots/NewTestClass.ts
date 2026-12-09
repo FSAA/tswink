@@ -5,6 +5,7 @@ import type NewTag from './NewTag'
 
 // <non-auto-generated-import-declarations>
 import TestImport from "./TestImport"
+
 // </non-auto-generated-import-declarations>
 
 export default interface NewTestClass extends BaseModel {

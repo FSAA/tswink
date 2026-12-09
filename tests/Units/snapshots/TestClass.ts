@@ -6,6 +6,7 @@ import type TestClassTagPivot from './TestClassTagPivot'
 
 // <non-auto-generated-import-declarations>
 import TestImport from "./TestImport"
+
 // </non-auto-generated-import-declarations>
 
 export default interface TestClass extends BaseModel {

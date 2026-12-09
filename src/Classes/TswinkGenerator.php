@@ -98,7 +98,6 @@ class TswinkGenerator
         $class = null;
         $fileContent = file_get_contents($filePath);
         if ($fileContent && (ClassExpression::tryParse($fileContent, $class, $codeGenerationOptions) || EnumExpression::tryParse($fileContent, $class, $codeGenerationOptions))) {
-            assertNotNull($class); // Since the tryParse returned true, the class is not null
             $basePath = $this->resolveDestination($class, $enumsDestination, $classesDestination);
             if ($class->baseClassName != "Enum") {
                 if (!$codeGenerationOptions->useInterfaceInsteadOfClass) {
