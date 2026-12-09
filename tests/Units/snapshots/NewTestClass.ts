@@ -4,7 +4,7 @@ import type NewUser from './NewUser'
 import type NewTag from './NewTag'
 
 // <non-auto-generated-import-declarations>
-import TestImport from "./TestImport"
+import NewTestImport from "./NewTestImport"
 
 // </non-auto-generated-import-declarations>
 
@@ -36,15 +36,14 @@ export default interface NewTestClass extends BaseModel {
 
     // <non-auto-generated-class-declarations>
 
-    public testAttribute: any;
-    public testFunction(): any {
-
-    }
+    newTestAttribute: any;
+    newTestFunction(): any;
 
     // </non-auto-generated-class-declarations>
 }
 
 // <non-auto-generated-code>
+export const newTestCode = true;
 
 // </non-auto-generated-code>
 

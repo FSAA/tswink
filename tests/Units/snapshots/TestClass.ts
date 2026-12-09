@@ -37,10 +37,8 @@ export default interface TestClass extends BaseModel {
 
     // <non-auto-generated-class-declarations>
 
-    public testAttribute: any;
-    public testFunction(): any {
-
-    }
+    testAttribute: any;
+    testFunction(): any;
 
     // </non-auto-generated-class-declarations>
 }

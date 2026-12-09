@@ -235,8 +235,8 @@ class TswinkGeneratorComprehensiveTest extends TestCase
         $this->assertStringContainsString("// </non-auto-generated-import-declarations>", $testClassContent);
 
         $this->assertStringContainsString("// <non-auto-generated-class-declarations>", $testClassContent);
-        $this->assertStringContainsString("public testAttribute: any;", $testClassContent);
-        $this->assertStringContainsString("public testFunction(): any {", $testClassContent);
+        $this->assertStringContainsString("testAttribute: any;", $testClassContent);
+        $this->assertStringContainsString("testFunction(): any;", $testClassContent);
         $this->assertStringContainsString("// </non-auto-generated-class-declarations>", $testClassContent);
 
         $this->assertStringContainsString("// <non-auto-generated-code>", $testClassContent);

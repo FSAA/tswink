@@ -146,6 +146,11 @@ class TswinkGeneratorTest extends TestCase
         $newTestClassContent = file_get_contents($classesDestination . "/NewTestClass.ts");
         $this->assertNotFalse($newTestClassContent, "Failed to read NewTestClass file");
         $this->assertStringContainsString("import type NewUser from './NewUser'", $newTestClassContent);
+        $this->assertStringContainsString('import NewTestImport from "./NewTestImport"', $newTestClassContent);
+        $this->assertStringNotContainsString('import TestImport from "./TestImport"', $newTestClassContent);
+        $this->assertStringContainsString("newTestAttribute: any;", $newTestClassContent);
+        $this->assertStringNotContainsString("testAttribute: any;", $newTestClassContent);
+        $this->assertStringContainsString("export const newTestCode = true;", $newTestClassContent);
 
         // Interfaces don't have constructors - skip constructor tests
 
@@ -154,8 +159,8 @@ class TswinkGeneratorTest extends TestCase
         $this->assertStringContainsString("import TestImport from \"./TestImport\"", $testClassContent);
         $this->assertStringContainsString("// </non-auto-generated-import-declarations>", $testClassContent);
         $this->assertStringContainsString("// <non-auto-generated-class-declarations>", $testClassContent);
-        $this->assertStringContainsString("public testAttribute: any;", $testClassContent);
-        $this->assertStringContainsString("public testFunction(): any {", $testClassContent);
+        $this->assertStringContainsString("testAttribute: any;", $testClassContent);
+        $this->assertStringContainsString("testFunction(): any;", $testClassContent);
         $this->assertStringContainsString("// </non-auto-generated-class-declarations>", $testClassContent);
         $this->assertStringContainsString("// <non-auto-generated-code>", $testClassContent);
         $this->assertStringContainsString("// </non-auto-generated-code>", $testClassContent);
